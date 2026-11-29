@@ -99,9 +99,11 @@ if [ -n "$cwd" ]; then
   pathseg="${BBL}▸ ${cwd}${R}"
 fi
 
+out=""
 if [ -n "$model" ]; then
   [ -n "$effort" ] && tag="${model}·${effort}" || tag="$model"
-  printf '%s' "${CYN}[${tag}]${R} ${parts}${pathseg:+  $pathseg}"
-else
-  printf '%s' "${parts}${pathseg:+${parts:+  }$pathseg}"
+  out="${CYN}[${tag}]${R}"
 fi
+[ -n "$parts" ] && out="${out:+$out }${parts}"
+[ -n "$pathseg" ] && out="${out:+$out  }${pathseg}"
+printf '%s' "$out"
