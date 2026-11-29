@@ -3,7 +3,7 @@
 A status line for Claude Code, written in POSIX `sh`.
 
 ```
-[Sonnet 5.5·medium] ctx:12% | 5h:34%(2h15m,61%) | hit:88%(58m) | $0.18 | ~/project
+[Sonnet 5.5·medium] ctx:12%|5h:34%(2h15m,61%)|hit:88%(58m)|$0.18  ▸ ~/project
 ```
 
 | Segment | Meaning |
