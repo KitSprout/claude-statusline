@@ -88,7 +88,9 @@ if [ -n "$hitr" ]; then
 fi
 
 if [ -n "$cost" ] && [ "$cost" != "0" ]; then
-  add "${DIM}$(awk "BEGIN{printf\"\$%.2f\",$cost+0}")${R}"
+  # Assign first: bash 3.2 (macOS /bin/sh) brace-expands {…,…} inside "$(…)" in a command argument
+  cost_str=$(awk -v c="$cost" 'BEGIN{printf "$%.2f", c+0}')
+  add "${DIM}${cost_str}${R}"
 fi
 
 if [ -n "$cwd" ]; then
