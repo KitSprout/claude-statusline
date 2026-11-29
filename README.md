@@ -3,7 +3,7 @@
 A status line for Claude Code, written in POSIX `sh`.
 
 ```
-[Sonnet 5.5·medium] ctx:12%|5h:34%(2h15m,61%)|hit:88%(58m)|$0.18  ▸ ~/project
+[Sonnet 5.5·medium] ctx:12%|5h:34%(2h15m,61%)|hit:88%(58m)|$0.18  ~/project
 ```
 
 | Segment | Meaning |
@@ -13,7 +13,7 @@ A status line for Claude Code, written in POSIX `sh`.
 | `5h` | 5-hour usage; in parentheses: time until reset, then 7-day usage. Falls back to `7d:N%(reset)` when no 5-hour data is provided |
 | `hit` | Prompt cache hit ratio; in parentheses: time until the cache expires, or `cold` |
 | `$` | Session cost |
-| `▸ path` | Working directory, `$HOME` shown as `~`. Shown in full up to 40 characters; longer paths keep only the last two directories (`…/agent_files/claude-statusline`). Set apart by two spaces instead of a separator |
+| `path` | Working directory, `$HOME` shown as `~`. Shown in full up to 40 characters; longer paths keep only the last two directories (`…/agent_files/claude-statusline`). Set apart by two spaces instead of a separator |
 
 Segments whose data is missing are skipped.
 

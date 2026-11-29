@@ -96,7 +96,7 @@ if [ -n "$cwd" ]; then
   # Longer paths keep only the last two directories; "…/" marks the trimmed prefix
   # Paths up to 40 characters are shown in full
   cwd=$(printf '%s' "$cwd" | awk -F/ '{n=NF; if(length($0)>40 && n>3) printf "…/%s/%s",$(n-1),$n; else printf "%s",$0}')
-  pathseg="${BBL}▸ ${cwd}${R}"
+  pathseg="${BBL}${cwd}${R}"
 fi
 
 out=""
